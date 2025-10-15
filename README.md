@@ -74,4 +74,4 @@ I created this design to understand how large-scale systems are built in AWS usi
 
 ## 👤 Author
 **Raemond*  
-🌐 [GitHub Profile](https://github.com/your-github-username](https://github.com/iam-arellano))
+🌐 [GitHub Profile](https://github.com/iam-arellano)
